@@ -1,0 +1,8 @@
+{
+    "scripts": {
+        "link:prod": "supabase link --project-ref vkalmfgswoawrrbdvjfo",
+        "link:develop": "supabase link --project-ref vhmrbgodugzvvtqoaace",
+        "push:prod": "supabase link --project-ref vkalmfgswoawrrbdvjfo && supabase db push",
+        "push:develop": "supabase link --project-ref vhmrbgodugzvvtqoaace && supabase db push"
+    }
+}
